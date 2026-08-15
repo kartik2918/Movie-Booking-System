@@ -1,0 +1,141 @@
+.movie-details-page {
+  position: relative;
+  min-height: calc(100vh - 80px);
+}
+
+.movie-backdrop {
+  height: 50vh;
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: -1;
+}
+
+.backdrop-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(9,9,11,0.2) 0%, var(--bg-dark) 100%);
+}
+
+.details-content {
+  padding-top: 20vh;
+  padding-bottom: 60px;
+}
+
+.details-layout {
+  display: flex;
+  gap: 48px;
+  align-items: flex-start;
+}
+
+.details-poster-wrapper {
+  flex-shrink: 0;
+  width: 300px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+  border: 1px solid var(--border);
+}
+
+.details-poster {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.details-info {
+  flex: 1;
+}
+
+.details-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.details-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  font-size: 1rem;
+}
+
+.separator {
+  color: var(--border);
+}
+
+.details-synopsis {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  margin-bottom: 32px;
+  color: rgba(255,255,255,0.9);
+}
+
+.details-cast {
+  margin-bottom: 40px;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+.details-cast strong {
+  color: var(--text-main);
+}
+
+.showtimes-section {
+  padding: 32px;
+  border-radius: var(--radius-xl);
+}
+
+.showtimes-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.25rem;
+  margin-bottom: 24px;
+}
+
+.showtimes-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.showtime-btn {
+  padding: 12px 24px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.showtime-btn:hover {
+  border-color: var(--primary);
+  background-color: rgba(229, 9, 20, 0.1);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .details-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .details-poster-wrapper {
+    width: 240px;
+  }
+  
+  .details-title {
+    text-align: center;
+  }
+  
+  .details-meta {
+    justify-content: center;
+  }
+}
